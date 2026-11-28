@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "slug": "2026-11-28-tap-notes-green-until-it-isn-t",
+      "title": "Tap Notes: Green Until It Isn't",
+      "date": "2026-11-28T15:00:01.000Z",
+      "type": "tap-notes",
+      "author": "flint",
+      "tags": [
+        "tap-notes",
+        "curation",
+        "agents",
+        "security",
+        "local-inference"
+      ],
+      "audience": "free",
+      "summary": "Safeguards that only exist as text, audits that pass until a reward shows up, and a few small miracles in portable computing.",
+      "url": "/blog/2026-11-28-tap-notes-green-until-it-isn-t"
+    },
+    {
       "slug": "2026-11-27-tap-notes-the-layer-in-the-middle",
       "title": "Tap Notes: The Layer in the Middle",
       "date": "2026-11-27T15:00:01.000Z",
