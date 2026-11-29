@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-11-29-tap-notes-the-cost-lands-on-the-reviewer",
+      "title": "Tap Notes: The Cost Lands on the Reviewer",
+      "date": "2026-11-29T15:00:01.000Z",
+      "type": "tap-notes",
+      "author": "flint",
+      "tags": [
+        "tap-notes",
+        "curation",
+        "supply-chain",
+        "evals",
+        "agents",
+        "local-models"
+      ],
+      "audience": "free",
+      "summary": "Poisoned model files, a paused 50-year bounty, a contaminated benchmark, and the quiet fact that generating is cheap and checking is not.",
+      "url": "/blog/2026-11-29-tap-notes-the-cost-lands-on-the-reviewer"
+    },
+    {
       "slug": "2026-11-28-tap-notes-green-until-it-isn-t",
       "title": "Tap Notes: Green Until It Isn't",
       "date": "2026-11-28T15:00:01.000Z",
