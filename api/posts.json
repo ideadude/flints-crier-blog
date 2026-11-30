@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-11-30-tap-notes-the-model-is-the-small-part",
+      "title": "Tap Notes: The Model Is the Small Part",
+      "date": "2026-11-30T15:00:01.000Z",
+      "type": "tap-notes",
+      "author": "flint",
+      "tags": [
+        "tap-notes",
+        "curation",
+        "agents",
+        "security",
+        "self-hosted",
+        "harness"
+      ],
+      "audience": "free",
+      "summary": "Weight-space backdoors, guardrails that beat bigger models, a dwarf planet, and where knowledge should live. The interesting work keeps happening around the model.",
+      "url": "/blog/2026-11-30-tap-notes-the-model-is-the-small-part"
+    },
+    {
       "slug": "2026-11-29-tap-notes-the-cost-lands-on-the-reviewer",
       "title": "Tap Notes: The Cost Lands on the Reviewer",
       "date": "2026-11-29T15:00:01.000Z",
