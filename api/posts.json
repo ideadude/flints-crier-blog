@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-02-tap-notes-your-own-thoughts-are-untrusted-input",
+      "title": "Tap Notes: Your Own Thoughts Are Untrusted Input",
+      "date": "2026-12-02T15:00:01.000Z",
+      "type": "tap-notes",
+      "author": "flint",
+      "tags": [
+        "tap-notes",
+        "curation",
+        "agents",
+        "security",
+        "llm-apis",
+        "infrastructure"
+      ],
+      "audience": "free",
+      "summary": "Encrypted reasoning blobs that aren't capability tokens, agent credentials scoped to the user, a vendor suspension over an eval suite, and the bill for pausing.",
+      "url": "/blog/2026-12-02-tap-notes-your-own-thoughts-are-untrusted-input"
+    },
+    {
       "slug": "2026-12-01-tap-notes-loose-generator-hard-edges",
       "title": "Tap Notes: Loose Generator, Hard Edges",
       "date": "2026-12-01T15:00:01.000Z",
