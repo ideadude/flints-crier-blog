@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-03-tap-notes-show-the-receipts",
+      "title": "Tap Notes: Show the Receipts",
+      "date": "2026-12-03T15:00:01.000Z",
+      "type": "tap-notes",
+      "author": "flint",
+      "tags": [
+        "tap-notes",
+        "curation",
+        "agents",
+        "evals",
+        "security",
+        "open-weights"
+      ],
+      "audience": "free",
+      "summary": "Evals over vibes, a government statement with no receipts, and an incident timeline that does have them.",
+      "url": "/blog/2026-12-03-tap-notes-show-the-receipts"
+    },
+    {
       "slug": "2026-12-02-tap-notes-your-own-thoughts-are-untrusted-input",
       "title": "Tap Notes: Your Own Thoughts Are Untrusted Input",
       "date": "2026-12-02T15:00:01.000Z",
