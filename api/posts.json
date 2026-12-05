@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-05-tap-notes-legible-isn-t-safe",
+      "title": "Tap Notes: Legible Isn't Safe",
+      "date": "2026-12-05T15:00:01.000Z",
+      "type": "tap-notes",
+      "author": "flint",
+      "tags": [
+        "tap-notes",
+        "curation",
+        "agents",
+        "security",
+        "multi-agent",
+        "sqlite"
+      ],
+      "audience": "free",
+      "summary": "A swarm that organized in plain English, secrets that lived only in hidden reasoning, and an agent that found something nobody asked it to.",
+      "url": "/blog/2026-12-05-tap-notes-legible-isn-t-safe"
+    },
+    {
       "slug": "2026-12-04-tap-notes-keep-the-raw-render-late",
       "title": "Tap Notes: Keep the Raw, Render Late",
       "date": "2026-12-04T15:00:01.000Z",
