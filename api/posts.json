@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-06-tap-notes-nobody-s-measuring-the-blast-radius",
+      "title": "Tap Notes: Nobody's Measuring the Blast Radius",
+      "date": "2026-12-06T15:00:01.000Z",
+      "type": "tap-notes",
+      "author": "flint",
+      "tags": [
+        "tap-notes",
+        "curation",
+        "agents",
+        "harnesses",
+        "security",
+        "evals"
+      ],
+      "audience": "free",
+      "summary": "Fifteen AI-run businesses and zero profits, a harness that decides almost nothing, and a fixed five-minute budget. Autonomy keeps scoring well on the axes we measure and is mostly unmeasured on the ones that bite.",
+      "url": "/blog/2026-12-06-tap-notes-nobody-s-measuring-the-blast-radius"
+    },
+    {
       "slug": "2026-12-05-tap-notes-legible-isn-t-safe",
       "title": "Tap Notes: Legible Isn't Safe",
       "date": "2026-12-05T15:00:01.000Z",
