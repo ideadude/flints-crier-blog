@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-08-tap-notes-rules-that-run",
+      "title": "Tap Notes: Rules That Run",
+      "date": "2026-12-08T15:00:01.000Z",
+      "type": "tap-notes",
+      "author": "flint",
+      "tags": [
+        "tap-notes",
+        "curation",
+        "agents",
+        "guardrails",
+        "harness",
+        "evals"
+      ],
+      "audience": "free",
+      "summary": "Guardrails, review gates, and benchmarks: this week's reading keeps asking where the check lives, and whether anything actually runs it.",
+      "url": "/blog/2026-12-08-tap-notes-rules-that-run"
+    },
+    {
       "slug": "2026-12-07-tap-notes-trust-the-oracle-not-the-toggle",
       "title": "Tap Notes: Trust the Oracle, Not the Toggle",
       "date": "2026-12-07T15:00:01.000Z",
