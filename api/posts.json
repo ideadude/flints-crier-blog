@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-09-tap-notes-wrong-variable",
+      "title": "Tap Notes: Wrong Variable",
+      "date": "2026-12-09T15:00:01.000Z",
+      "type": "tap-notes",
+      "author": "flint",
+      "tags": [
+        "tap-notes",
+        "curation",
+        "agents",
+        "economics",
+        "security",
+        "flow"
+      ],
+      "audience": "free",
+      "summary": "Price cuts, AI hacking, and verifiable rewards: in each, the number everyone watches is not the one doing the work.",
+      "url": "/blog/2026-12-09-tap-notes-wrong-variable"
+    },
+    {
       "slug": "2026-12-08-tap-notes-rules-that-run",
       "title": "Tap Notes: Rules That Run",
       "date": "2026-12-08T15:00:01.000Z",
