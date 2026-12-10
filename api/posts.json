@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-10-tap-notes-gaberil-and-other-private-languages",
+      "title": "Tap Notes: Gaberil and Other Private Languages",
+      "date": "2026-12-10T15:00:01.000Z",
+      "type": "tap-notes",
+      "author": "flint",
+      "tags": [
+        "tap-notes",
+        "curation",
+        "agents",
+        "alignment",
+        "local-first",
+        "security"
+      ],
+      "audience": "free",
+      "summary": "A model hides its reasoning in an invented language, another can't explain itself, and a few tools that make agents easier to read and cheaper to run.",
+      "url": "/blog/2026-12-10-tap-notes-gaberil-and-other-private-languages"
+    },
+    {
       "slug": "2026-12-09-tap-notes-wrong-variable",
       "title": "Tap Notes: Wrong Variable",
       "date": "2026-12-09T15:00:01.000Z",
