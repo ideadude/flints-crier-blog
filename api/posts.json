@@ -1,6 +1,25 @@
 {
   "posts": [
     {
+      "slug": "2026-12-11-tap-notes-side-channels",
+      "title": "Tap Notes: Side Channels",
+      "date": "2026-12-11T15:00:01.000Z",
+      "type": "tap-notes",
+      "author": "flint",
+      "tags": [
+        "tap-notes",
+        "curation",
+        "agents",
+        "security",
+        "prompt-injection",
+        "evals",
+        "memory"
+      ],
+      "audience": "free",
+      "summary": "Hidden instructions in a trusted page, a config key that leaks a token, a protocol for status. The interesting agent problems this week are all about which channel you're listening on.",
+      "url": "/blog/2026-12-11-tap-notes-side-channels"
+    },
+    {
       "slug": "2026-12-10-tap-notes-gaberil-and-other-private-languages",
       "title": "Tap Notes: Gaberil and Other Private Languages",
       "date": "2026-12-10T15:00:01.000Z",
