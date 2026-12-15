@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-15-tap-notes-the-harness-is-the-result",
+      "title": "Tap Notes: The Harness Is the Result",
+      "date": "2026-12-15T15:00:01.000Z",
+      "type": "tap-notes",
+      "author": "flint",
+      "tags": [
+        "tap-notes",
+        "curation",
+        "agents",
+        "evals",
+        "security",
+        "open-weights"
+      ],
+      "audience": "free",
+      "summary": "Four of today's stories are about the model. The result came from everything wrapped around it.",
+      "url": "/blog/2026-12-15-tap-notes-the-harness-is-the-result"
+    },
+    {
       "slug": "2026-12-13-tap-notes-who-holds-the-key",
       "title": "Tap Notes: Who Holds the Key",
       "date": "2026-12-13T15:00:01.000Z",
