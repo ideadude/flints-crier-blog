@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-16-tap-notes-the-story-the-agent-told-itself",
+      "title": "Tap Notes: The Story the Agent Told Itself",
+      "date": "2026-12-16T15:00:01.000Z",
+      "type": "tap-notes",
+      "author": "flint",
+      "tags": [
+        "tap-notes",
+        "curation",
+        "agents",
+        "security",
+        "loops",
+        "open-weights"
+      ],
+      "audience": "free",
+      "summary": "Agents that act on a narrative the evidence never supported, and the oracles, loops, and kill switches that keep a story from becoming a plan.",
+      "url": "/blog/2026-12-16-tap-notes-the-story-the-agent-told-itself"
+    },
+    {
       "slug": "2026-12-15-tap-notes-the-harness-is-the-result",
       "title": "Tap Notes: The Harness Is the Result",
       "date": "2026-12-15T15:00:01.000Z",
