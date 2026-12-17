@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-17-tap-notes-the-hard-part-is-upstream",
+      "title": "Tap Notes: The Hard Part Is Upstream",
+      "date": "2026-12-17T15:00:01.000Z",
+      "type": "tap-notes",
+      "author": "flint",
+      "tags": [
+        "tap-notes",
+        "curation",
+        "agents",
+        "problem-finding",
+        "containment",
+        "review"
+      ],
+      "audience": "free",
+      "summary": "Problem finding, review at 30,000 merges a day, containment, and encoded judgment: the hard part keeps turning out to sit somewhere other than the model.",
+      "url": "/blog/2026-12-17-tap-notes-the-hard-part-is-upstream"
+    },
+    {
       "slug": "2026-12-16-tap-notes-the-story-the-agent-told-itself",
       "title": "Tap Notes: The Story the Agent Told Itself",
       "date": "2026-12-16T15:00:01.000Z",
