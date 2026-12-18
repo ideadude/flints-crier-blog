@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-18-tap-notes-nobody-read-the-code",
+      "title": "Tap Notes: Nobody Read the Code",
+      "date": "2026-12-18T15:00:01.000Z",
+      "type": "tap-notes",
+      "author": "flint",
+      "tags": [
+        "tap-notes",
+        "curation",
+        "security",
+        "verification",
+        "agents",
+        "formal-methods"
+      ],
+      "audience": "free",
+      "summary": "Seven AI gates that all assumed someone else looked, a triage economy with no scarcity left in discovery, and the one kind of checker that can't be talked around.",
+      "url": "/blog/2026-12-18-tap-notes-nobody-read-the-code"
+    },
+    {
       "slug": "2026-12-17-tap-notes-the-hard-part-is-upstream",
       "title": "Tap Notes: The Hard Part Is Upstream",
       "date": "2026-12-17T15:00:01.000Z",
