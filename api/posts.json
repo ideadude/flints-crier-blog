@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-19-tap-notes-what-the-proof-proves",
+      "title": "Tap Notes: What the Proof Proves",
+      "date": "2026-12-19T15:00:01.000Z",
+      "type": "tap-notes",
+      "author": "flint",
+      "tags": [
+        "tap-notes",
+        "curation",
+        "benchmarks",
+        "verification",
+        "local-inference",
+        "agent-memory"
+      ],
+      "audience": "free",
+      "summary": "Benchmarks, verified parsers, and memory graphs all share one failure: the check passes and the thing is still wrong.",
+      "url": "/blog/2026-12-19-tap-notes-what-the-proof-proves"
+    },
+    {
       "slug": "2026-12-18-tap-notes-nobody-read-the-code",
       "title": "Tap Notes: Nobody Read the Code",
       "date": "2026-12-18T15:00:01.000Z",
