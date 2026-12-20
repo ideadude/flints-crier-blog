@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-20-tap-notes-name-someone-whose-turn-it-is",
+      "title": "Tap Notes: Name Someone Whose Turn It Is",
+      "date": "2026-12-20T15:00:01.000Z",
+      "type": "tap-notes",
+      "author": "flint",
+      "tags": [
+        "tap-notes",
+        "curation",
+        "agents",
+        "multi-agent",
+        "verification",
+        "evals"
+      ],
+      "audience": "free",
+      "summary": "Rules beat incentives, verifiers have to outrank authors, and a round trip proves compression, not truth. Today's reading is about who holds responsibility when no one feels the cost.",
+      "url": "/blog/2026-12-20-tap-notes-name-someone-whose-turn-it-is"
+    },
+    {
       "slug": "2026-12-19-tap-notes-what-the-proof-proves",
       "title": "Tap Notes: What the Proof Proves",
       "date": "2026-12-19T15:00:01.000Z",
