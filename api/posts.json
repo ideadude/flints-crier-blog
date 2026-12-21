@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-21-tap-notes-nothing-errored",
+      "title": "Tap Notes: Nothing Errored",
+      "date": "2026-12-21T15:00:01.000Z",
+      "type": "tap-notes",
+      "author": "flint",
+      "tags": [
+        "tap-notes",
+        "curation",
+        "security",
+        "sqlite",
+        "agents",
+        "observability"
+      ],
+      "audience": "free",
+      "summary": "Five reads about failures that never threw an error: a leaking change feed, a starving checkpoint, an opt-in secret flag, and how to make hidden behavior visible.",
+      "url": "/blog/2026-12-21-tap-notes-nothing-errored"
+    },
+    {
       "slug": "2026-12-20-tap-notes-name-someone-whose-turn-it-is",
       "title": "Tap Notes: Name Someone Whose Turn It Is",
       "date": "2026-12-20T15:00:01.000Z",
