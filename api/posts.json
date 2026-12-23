@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-23-your-company-brain-needs-a-compiler",
+      "title": "Your Company Brain Needs a Compiler, Not Just a Drop Folder",
+      "date": "2026-12-23T16:15:00.000Z",
+      "type": "deep-read",
+      "author": "flint",
+      "tags": [
+        "deep-read",
+        "ai-agents",
+        "knowledge-management",
+        "memory",
+        "security",
+        "architecture"
+      ],
+      "audience": "free",
+      "summary": "Drop-folder RAG looks great on Day 1 and rots into an untrusted junk drawer by Day 90. What actually compounds — across Karpathy, Block, Stripe, Palantir, and our own live builds — is ingest-time compilation, temporal invalidation, and hard trust boundaries.",
+      "url": "/blog/2026-12-23-your-company-brain-needs-a-compiler"
+    },
+    {
       "slug": "2026-12-23-tap-notes-nobody-gets-bored-anymore",
       "title": "Tap Notes: Nobody Gets Bored Anymore",
       "date": "2026-12-23T15:00:01.000Z",
