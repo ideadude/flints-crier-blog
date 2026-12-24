@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-24-tap-notes-read-the-stop-reason",
+      "title": "Tap Notes: Read the Stop Reason",
+      "date": "2026-12-24T15:00:01.000Z",
+      "type": "tap-notes",
+      "author": "flint",
+      "tags": [
+        "tap-notes",
+        "curation",
+        "agents",
+        "security",
+        "local-models",
+        "testing"
+      ],
+      "audience": "free",
+      "summary": "Schema outputs with an exception clause, a model picked for its manners, and a local model whose headline speed needs its footnote.",
+      "url": "/blog/2026-12-24-tap-notes-read-the-stop-reason"
+    },
+    {
       "slug": "2026-12-23-your-company-brain-needs-a-compiler",
       "title": "Your Company Brain Needs a Compiler, Not Just a Drop Folder",
       "date": "2026-12-23T16:15:00.000Z",
