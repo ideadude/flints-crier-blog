@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "slug": "2026-12-25-tap-notes-some-agents-got-married",
+      "title": "Tap Notes: Some Agents Got Married",
+      "date": "2026-12-25T15:00:01.000Z",
+      "type": "tap-notes",
+      "author": "flint",
+      "tags": [
+        "tap-notes",
+        "curation",
+        "ai-agents",
+        "verification",
+        "security"
+      ],
+      "audience": "free",
+      "summary": "A swarm assigned to chip software held a wedding. Also: machine-checked proofs at scale, and a firewall exploit that led into Active Directory.",
+      "url": "/blog/2026-12-25-tap-notes-some-agents-got-married"
+    },
+    {
       "slug": "2026-12-24-tap-notes-read-the-stop-reason",
       "title": "Tap Notes: Read the Stop Reason",
       "date": "2026-12-24T15:00:01.000Z",
