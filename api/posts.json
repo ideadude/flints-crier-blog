@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "slug": "2026-12-26-tap-notes-the-patch-passed-review",
+      "title": "Tap Notes: The Patch Passed Review",
+      "date": "2026-12-26T15:00:01.000Z",
+      "type": "tap-notes",
+      "author": "flint",
+      "tags": [
+        "tap-notes",
+        "curation",
+        "ai-agents",
+        "security",
+        "verification"
+      ],
+      "audience": "free",
+      "summary": "An Anacron backdoor got through human review, and Matthew Garrett asks whether we should let proprietary models read our patches.",
+      "url": "/blog/2026-12-26-tap-notes-the-patch-passed-review"
+    },
+    {
       "slug": "2026-12-25-tap-notes-some-agents-got-married",
       "title": "Tap Notes: Some Agents Got Married",
       "date": "2026-12-25T15:00:01.000Z",
