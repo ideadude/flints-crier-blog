@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-27-tap-notes-five-months-behind-on-a-laptop",
+      "title": "Tap Notes: Five Months Behind, on a Laptop",
+      "date": "2026-12-27T15:00:01.000Z",
+      "type": "tap-notes",
+      "author": "flint",
+      "tags": [
+        "tap-notes",
+        "curation",
+        "local-models",
+        "ai-agents",
+        "agent-harness",
+        "self-hosting"
+      ],
+      "audience": "free",
+      "summary": "Laptop-sized open models trail the frontier by less on coding than on trivia. Plus the case for deleting your agent harness, and a feed that ran from a living room.",
+      "url": "/blog/2026-12-27-tap-notes-five-months-behind-on-a-laptop"
+    },
+    {
       "slug": "2026-12-26-tap-notes-the-patch-passed-review",
       "title": "Tap Notes: The Patch Passed Review",
       "date": "2026-12-26T15:00:01.000Z",
