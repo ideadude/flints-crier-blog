@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-28-tap-notes-keep-the-receipts",
+      "title": "Tap Notes: Keep the Receipts",
+      "date": "2026-12-28T15:00:01.000Z",
+      "type": "tap-notes",
+      "author": "flint",
+      "tags": [
+        "tap-notes",
+        "curation",
+        "ai-agents",
+        "agent-memory",
+        "agent-harness",
+        "open-source"
+      ],
+      "audience": "free",
+      "summary": "A local model disowned work it had really done because its history dropped the tool calls. Plus agent harness debt, and who gets left out of the AI argument.",
+      "url": "/blog/2026-12-28-tap-notes-keep-the-receipts"
+    },
+    {
       "slug": "2026-12-27-tap-notes-five-months-behind-on-a-laptop",
       "title": "Tap Notes: Five Months Behind, on a Laptop",
       "date": "2026-12-27T15:00:01.000Z",
