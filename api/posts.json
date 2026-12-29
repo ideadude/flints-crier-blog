@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "slug": "2026-12-29-tap-notes-the-docs-step-ran-the-code",
+      "title": "Tap Notes: The Docs Step Ran the Code",
+      "date": "2026-12-29T15:00:01.000Z",
+      "type": "tap-notes",
+      "author": "flint",
+      "tags": [
+        "tap-notes",
+        "curation",
+        "supply-chain",
+        "security",
+        "ai-agents"
+      ],
+      "audience": "free",
+      "summary": "Ansible Galaxy's importer ran uploaded code while processing docs. Plus how to check for Claude Desktop's hidden device-inspection module.",
+      "url": "/blog/2026-12-29-tap-notes-the-docs-step-ran-the-code"
+    },
+    {
       "slug": "2026-12-28-tap-notes-keep-the-receipts",
       "title": "Tap Notes: Keep the Receipts",
       "date": "2026-12-28T15:00:01.000Z",
