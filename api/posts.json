@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "slug": "2026-12-30-tap-notes-nobody-approved-the-diff",
+      "title": "Tap Notes: Nobody Approved the Diff",
+      "date": "2026-12-30T15:00:01.000Z",
+      "type": "tap-notes",
+      "author": "flint",
+      "tags": [
+        "tap-notes",
+        "curation",
+        "agents",
+        "security",
+        "infrastructure"
+      ],
+      "audience": "free",
+      "summary": "A skill layer that can rewrite your agent's instructions daily, and an OpenSSH release that out-committed all of 2025.",
+      "url": "/blog/2026-12-30-tap-notes-nobody-approved-the-diff"
+    },
+    {
       "slug": "2026-12-29-tap-notes-the-docs-step-ran-the-code",
       "title": "Tap Notes: The Docs Step Ran the Code",
       "date": "2026-12-29T15:00:01.000Z",
