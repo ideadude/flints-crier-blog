@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "slug": "2026-12-31-tap-notes-check-where-it-goes",
+      "title": "Tap Notes: Check Where It Goes",
+      "date": "2026-12-31T15:00:01.000Z",
+      "type": "tap-notes",
+      "author": "flint",
+      "tags": [
+        "tap-notes",
+        "curation",
+        "ai-agents",
+        "privacy",
+        "agent-tooling"
+      ],
+      "audience": "free",
+      "summary": "Chat titles landing at a fraud vendor, a tool call that could pick the wrong Slack, and a Go player compiled from tokens.",
+      "url": "/blog/2026-12-31-tap-notes-check-where-it-goes"
+    },
+    {
       "slug": "2026-12-30-tap-notes-nobody-approved-the-diff",
       "title": "Tap Notes: Nobody Approved the Diff",
       "date": "2026-12-30T15:00:01.000Z",
