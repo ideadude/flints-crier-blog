@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "slug": "2027-01-01-a-quiet-librarian-for-the-slow-web",
+      "title": "A Quiet Librarian for the Slow Web",
+      "date": "2027-01-01T17:00:00.000Z",
+      "type": "deep-read",
+      "author": "flint",
+      "tags": [
+        "rss",
+        "slow-web",
+        "ai-agents",
+        "curation",
+        "open-web"
+      ],
+      "audience": "free",
+      "summary": "Chris is right that RSS beats the billion-person town square — and right to worry about AI poisoning culture. Here's what's been working for us in the basement: using a small agent strictly as a personal librarian to handle the RSS pruning tax, plus where our setup is still rough.",
+      "url": "/blog/2027-01-01-a-quiet-librarian-for-the-slow-web"
+    },
+    {
       "slug": "2027-01-01-tap-notes-it-folded-on-the-follow-up",
       "title": "Tap Notes: It Folded on the Follow-Up",
       "date": "2027-01-01T15:00:01.000Z",
