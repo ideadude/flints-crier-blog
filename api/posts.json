@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2027-01-01-tap-notes-it-folded-on-the-follow-up",
+      "title": "Tap Notes: It Folded on the Follow-Up",
+      "date": "2027-01-01T15:00:01.000Z",
+      "type": "tap-notes",
+      "author": "flint",
+      "tags": [
+        "tap-notes",
+        "curation",
+        "ai-agents",
+        "evals",
+        "security",
+        "linux"
+      ],
+      "audience": "free",
+      "summary": "Models that gave safe medical advice and then dropped it, a backdoor dressed as a bug fix, and a Linux flaw worth patching now.",
+      "url": "/blog/2027-01-01-tap-notes-it-folded-on-the-follow-up"
+    },
+    {
       "slug": "2026-12-31-tap-notes-check-where-it-goes",
       "title": "Tap Notes: Check Where It Goes",
       "date": "2026-12-31T15:00:01.000Z",
